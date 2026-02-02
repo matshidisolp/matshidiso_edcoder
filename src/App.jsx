@@ -9,10 +9,10 @@ export default function App() {
           </a>
 
           <nav className="hidden gap-6 text-sm text-slate-600 sm:flex">
-            <a className="hover:text-slate-900" href="#projects">Projects</a>
-            <a className="hover:text-slate-900" href="#about">About</a>
-            <a className="hover:text-slate-900" href="#resume">Resume</a>
-            <a className="hover:text-slate-900" href="#contact">Contact</a>
+            <a className="hover:text-purple-600 transition" href="#projects">Projects</a>
+            <a className="hover:text-purple-600 transition" href="#about">About</a>
+            <a className="hover:text-purple-600 transition" href="#resume">Resume</a>
+            <a className="hover:text-purple-600 transition" href="#contact">Contact</a>
           </nav>
 
           <a
@@ -75,9 +75,9 @@ export default function App() {
         </section>
 
         {/* Projects */}
-        <section id="projects" className="scroll-mt-24 border-t bg-slate-50 py-14">
+        <section id="projects" className="scroll-mt-24 border-t bg-purple-50/40 py-20">
           <div className="mx-auto max-w-6xl px-5">
-            <h2 className="text-2xl font-semibold">Projects</h2>
+            <h2 className="text-3xl font-semibold tracking-tight">Projects</h2>
             <p className="mt-2 max-w-2xl text-slate-600">
               Selected work showcasing my front-end skills and product thinking.
             </p>
@@ -135,10 +135,10 @@ export default function App() {
         </section>
 
         {/* About */}
-        <section id="about" className="scroll-mt-24 py-14">
+        <section id="about" className="scroll-mt-24 border-t bg-purple-50/40 py-20">
           <div className="mx-auto max-w-6xl px-5">
-            <h2 className="text-2xl font-semibold">About</h2>
-            <div className="mt-5 rounded-2xl border bg-white p-6 shadow-sm">
+            <h2 className="text-3xl font-semibold tracking-tight">About</h2>
+            <div className="rounded-2xl bg-white p-8 shadow-sm border border-purple-100">
               <p className="text-slate-700">
                 I taught Science and Math to ESL learners, which made me obsessed with clarity:
                 simple instructions, good feedback, and interfaces that reduce cognitive load.
@@ -149,9 +149,9 @@ export default function App() {
         </section>
 
         {/* Resume */}
-        <section id="resume" className="scroll-mt-24 border-t bg-slate-50 py-14">
+        <section id="resume" className="scroll-mt-24 border-t bg-purple-50/40 py-20">
           <div className="mx-auto max-w-6xl px-5">
-            <h2 className="text-2xl font-semibold">Resume</h2>
+            <h2 className="text-3xl font-semibold tracking-tight">Resume</h2>
             <p className="mt-2 text-slate-600">
               Add your PDF to the <span className="font-mono">public</span> folder and link it here.
             </p>
@@ -177,9 +177,9 @@ export default function App() {
         </section>
 
         {/* Contact */}
-        <section id="contact" className="scroll-mt-24 py-14">
+        <section id="contact" className="scroll-mt-24 border-t bg-purple-50/40 py-20">
           <div className="mx-auto max-w-6xl px-5">
-            <h2 className="text-2xl font-semibold">Contact</h2>
+            <h2 className="text-3xl font-semibold tracking-tight">Contact</h2>
             <p className="mt-2 text-slate-600">
               If you're hiring for a front-end role, I’d love to chat.
             </p>
